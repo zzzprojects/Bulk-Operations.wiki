@@ -3,7 +3,7 @@
 **Methods**
 
 - [Bulk Operations][bulk_operations_methods]
-- [Bulk Operations&lt;TEntity&gt;][bulk_operations_tentity__methods]
+- [Bulk Operations&lt;TEntity&gt;][bulk_operations_tentity_methods]
 - [FromQuery Methods][fromquery_methods]
 
 **Options**
