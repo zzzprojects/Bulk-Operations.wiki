@@ -117,7 +117,7 @@ bulk.ConnectionString = connection.ConnectionString;
 bulk.ConnectionFactory = () => connection;
 ```
 
-## Exeucting/Executed Events
+## Executing/Executed Events
 Customize bulk operations before and after the bulk operation is executed.
 
 **Properties:**
