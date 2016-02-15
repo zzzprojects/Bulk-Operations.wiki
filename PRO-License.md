@@ -1,0 +1,19 @@
+Every month, a new monthly trial of the PRO Version is available to let you evaluate all its features without limitations.
+
+Learn more about the **[PRO Version](http://bulk-operations.net/)**
+
+## Setup License
+Upon purchase completion, an email will be sent with your license key information.
+```csharp
+// using Z.BulkOperations; // Don't forget to include this.
+
+string licenseName = //... PRO license name
+string licenseKey = //... PRO license key
+
+Z.BulkOperations.LicenseManager.AddLicense(licenseName, licenseKey);
+```
+
+## Recommendation
+- Use the config file to store your license name and license key.
+- **Web App:** Use Application_Start in global.asax to activate your license.
+- **WinForm App:** Use the main thread method to activate your license.
