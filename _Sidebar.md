@@ -2,22 +2,22 @@
 
 **Methods**
 
-- [Bulk Operations][bulk_operations]
-- [Bulk Operations TEntity][bulk_operations_TEntity]
+- [Bulk Operations][bulk_operations_methods]
+- [Bulk Operations&lt;TEntity&gt;][bulk_operations_tentity__methods]
 - [FromQuery Methods][fromquery_methods]
 
 **Options**
-- [Column Mapping][column_mapping]
-- [Advanced Features][advanced_features]
-- [Performance Tuning][performance_tuning]
+- [Column Mapping][column_mapping_options]
+- [Advanced][advanced_options]
+- [Performance Tuning][performance_tuning_options]
 
-[PRO License]:[pro_license]
+[PRO License][pro_license]
 
 [getting_started]: https://github.com/zzzprojects/Bulk-Operations/wiki/Getting-Started
-[bulk_operations]: https://github.com/zzzprojects/Bulk-Operations/wiki/Bulk-Operations
-[bulk_operations_TEntity]: https://github.com/zzzprojects/Bulk-Operations/wiki/Bulk-Operations-TEntity
+[bulk_operations_methods]: https://github.com/zzzprojects/Bulk-Operations/wiki/Bulk-Operations-Methods
+[bulk_operations_tentity_methods]: https://github.com/zzzprojects/Bulk-Operations/wiki/Bulk-Operations-TEntity-Methods
 [fromquery_methods]: https://github.com/zzzprojects/Bulk-Operations/wiki/FromQuery-Methods
-[column_mapping]: https://github.com/zzzprojects/Bulk-Operations/wiki/Column-Mapping
-[advanced_features]: https://github.com/zzzprojects/Bulk-Operations/wiki/Advanced-Features
-[performance_tuning]: https://github.com/zzzprojects/Bulk-Operations/wiki/Performance-Tuning
+[column_mapping_options]: https://github.com/zzzprojects/Bulk-Operations/wiki/Column-Mapping-Options
+[advanced_options]: https://github.com/zzzprojects/Bulk-Operations/wiki/Advanced-Options
+[performance_tuning_options]: https://github.com/zzzprojects/Bulk-Operations/wiki/Performance-Tuning-Options
 [pro_license]: https://github.com/zzzprojects/Bulk-Operations/wiki/PRO-License
