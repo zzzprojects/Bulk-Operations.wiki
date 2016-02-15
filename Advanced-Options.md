@@ -1,3 +1,16 @@
+- <a href="#global-instance-setting">Global/Instance Setting</a>
+- <a href="#auditing">Auditing</a>
+- <a href="#automapping">AutoMapping</a>
+- <a href="#case-sensitive">Case Sensitive</a>
+- <a href="#command-parameter">Command Parameter</a>
+- <a href="#connection">Connection</a>
+- <a href="#executing-executed-events">Executing/Executed Events</a>
+- <a href="#logging">Logging</a>
+- <a href="#output-return-value">Output/Return Value</a>
+- <a href="#primary-key">Primary Key</a>
+- <a href="#sql-formula">SQL Formula</a>
+- <a href="#transient-error">Transient Error</a>
+
 ## Global/Instance Setting
 Set your configurationg globally (for all instances) or by instance.
 
