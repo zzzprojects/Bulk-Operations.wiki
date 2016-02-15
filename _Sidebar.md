@@ -6,10 +6,10 @@
 [Advanced Features]:[advanced_features]
 [Performance Tuning]:[performance_tuning]
 
-[getting_started]: http://
-[bulk_operations]: http://
-[bulk_operations_TEntity]: http://
-[fromquery_methods]: http://
-[column_mapping]: http://
-[advanced_features]: http://
-[performance_tuning]: http://
+[getting_started]: https://github.com/zzzprojects/Bulk-Operations/wiki/Getting-Started
+[bulk_operations]: https://github.com/zzzprojects/Bulk-Operations/wiki/Bulk-Operations
+[bulk_operations_TEntity]: https://github.com/zzzprojects/Bulk-Operations/wiki/Bulk-Operations-TEntity
+[fromquery_methods]: https://github.com/zzzprojects/Bulk-Operations/wiki/FromQuery-Methods
+[column_mapping]: https://github.com/zzzprojects/Bulk-Operations/wiki/Column-Mapping
+[advanced_features]: https://github.com/zzzprojects/Bulk-Operations/wiki/Advanced-Features
+[performance_tuning]: https://github.com/zzzprojects/Bulk-Operations/wiki/Performance-Tuning
