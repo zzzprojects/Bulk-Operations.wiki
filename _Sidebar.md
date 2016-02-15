@@ -1,16 +1,15 @@
 [Getting Started][getting_started]
 
-[Bulk Operations][bulk_operations]
+**Methods**
 
-[Bulk Operations TEntity][bulk_operations_TEntity]
+- [Bulk Operations][bulk_operations]
+- [Bulk Operations TEntity][bulk_operations_TEntity]
+- [FromQuery Methods][fromquery_methods]
 
-[FromQuery Methods][fromquery_methods]
-
-[Column Mapping][column_mapping]
-
-[Advanced Features][advanced_features]
-
-[Performance Tuning][performance_tuning]
+*Options**
+- [Column Mapping][column_mapping]
+- [Advanced Features][advanced_features]
+- [Performance Tuning][performance_tuning]
 
 [getting_started]: https://github.com/zzzprojects/Bulk-Operations/wiki/Getting-Started
 [bulk_operations]: https://github.com/zzzprojects/Bulk-Operations/wiki/Bulk-Operations
