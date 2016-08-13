@@ -20,3 +20,19 @@ Z.BulkOperations.LicenseManager.AddLicense(licenseName, licenseKey);
 - **Win Service:** Use the OnStart method to activate your license
 
 > The AddLicense must always be set before the first call to the library. Otherwise, the monthly trial will start.
+
+## How can I check if my license is valid?
+The validate method allow you to know whether your license is valid or not.
+```csharp
+// CHECK for default provider (SQL Server)
+if(!Z.BulkOperations.LicenseManager.LicenseManager.ValidateLicense())
+{
+   throw new Exception("Invalid License!");
+}
+
+// CHECK for a specific provider
+if (!Z.BulkOperations.LicenseManager.ValidateLicense(ProviderType.MySql))
+{
+   throw new Exception("Invalid License!");
+}
+```
