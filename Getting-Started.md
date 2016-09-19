@@ -46,6 +46,8 @@ bulk.BulkInsert(expando); // ExpandoObject
 - SQL Compact
 - MySQL
 - SQLite
+- PostgreSQL
+- Oracle
 
 ```csharp
 // One class for all providers!
