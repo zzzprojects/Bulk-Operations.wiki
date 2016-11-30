@@ -2,7 +2,17 @@ Every month, a new monthly trial of the PRO Version is available to let you eval
 
 Learn more about the **[PRO Version](http://bulk-operations.net/#pro)**
 
-## Setup License
+## Setup License from config file
+The license name and key can be directly be added in the app.config or web.config file.
+
+```csharp
+<appSettings>
+	<add key="Z_BulkOperations_LicenseName" value="[licenseName]"/>
+	<add key="Z_BulkOperations_LicenseKey" value="[licenseKey]"/>
+</appSettings>
+```
+
+## Setup License from Code
 Upon purchase completion, an email will be sent with your license key information.
 ```csharp
 // using Z.BulkOperations; // Don't forget to include this.
@@ -13,7 +23,7 @@ string licenseKey = //... PRO license key
 Z.BulkOperations.LicenseManager.AddLicense(licenseName, licenseKey);
 ```
 
-## Recommendation
+### Recommendation
 - Use the config file to store your license name and license key.
 - **Web App:** Use Application_Start in global.asax to activate your license.
 - **WinForm App:** Use the main thread method to activate your license.
