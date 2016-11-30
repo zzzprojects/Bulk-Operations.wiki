@@ -3,7 +3,7 @@ Every month, a new monthly trial of the PRO Version is available to let you eval
 Learn more about the **[PRO Version](http://bulk-operations.net/#pro)**
 
 ## Setup License from config file
-The license name and key can be directly be added in the app.config or web.config file.
+The license name and key can be directly be added in the app.config or web.config file in the appSettings section.
 
 ```csharp
 <appSettings>
