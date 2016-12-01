@@ -12,6 +12,8 @@ The license name and key can be directly be added in the app.config or web.confi
 </appSettings>
 ```
 
+> ENSURE to always test the license the first time you setup it
+
 ## Setup License from code
 Upon purchase completion, an email will be sent with your license key information.
 ```csharp
@@ -22,6 +24,8 @@ string licenseKey = //... PRO license key
 
 Z.BulkOperations.LicenseManager.AddLicense(licenseName, licenseKey);
 ```
+
+> ENSURE to always test the license the first time you setup it
 
 ### Recommendation
 - Use the config file to store your license name and license key.
